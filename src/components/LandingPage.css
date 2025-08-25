@@ -1,0 +1,61 @@
+.landing-page {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(-45deg, #d9473c, #5488b6, #270b7c, #2b863f);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+}
+
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.overlay {
+  background-color: rgba(61, 84, 151, 0.8);
+  padding: 50px 30px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(75, 57, 57, 0.1);
+  animation: fadeIn 2s ease forwards;
+}
+
+.title {
+  font-size: 36px;
+  color: #cac3c3;
+  margin-bottom: 20px;
+}
+
+.intro {
+  font-size: 20px;
+  color: #f08181;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.start-button {
+  padding: 12px 30px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start-button:hover {
+  transform: scale(1.1);
+  background-color: #45a049;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
